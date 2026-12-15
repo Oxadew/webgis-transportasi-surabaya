@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  color: #1e293b;
+}
+
+.topbar {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 10px 16px;
+  border-bottom: 2px solid #2563eb;
+  z-index: 1000;
+}
+
+.topbar h1 {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.topbar p {
+  font-size: 0.78rem;
+  color: #cbd5e1;
+  margin-top: 2px;
+}
+
+.map-wrapper {
+  flex: 1;
+  position: relative;
+}
+
+#map {
+  width: 100%;
+  height: 100%;
+}
+
+.legend {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 10px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  max-width: 240px;
+}
+
+.legend h4 {
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  color: #0f172a;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.swatch-poly {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  border-radius: 3px;
+}
+
+.swatch-line {
+  width: 16px;
+  height: 3px;
+  display: inline-block;
+}
+
+.swatch-point {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+@media (max-width: 640px) {
+  .topbar h1 {
+    font-size: 0.88rem;
+  }
+  .topbar p {
+    font-size: 0.7rem;
+  }
+  .legend {
+    font-size: 0.72rem;
+    padding: 8px 10px;
+    max-width: 185px;
+  }
+}
